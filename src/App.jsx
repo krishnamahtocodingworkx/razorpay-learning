@@ -16,6 +16,10 @@ function App() {
     amount: null,
   });
 
+  console.log("Base URL:", baseURL);
+  console.log("Test Key ID:", testId);
+  console.log("Test Key Secret:", testKey);
+
   const handleCreateOrder = async () => {
     try {
       const res = await axios.post(baseURL+"api/v1/razorpay/create-order", {
